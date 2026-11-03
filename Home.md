@@ -9,5 +9,5 @@ BExceptMod is a client-side Fabric mod for Minecraft 1.21.11, 26.1, 26.2, and
 - [Performance mode](Performance-Mode.md)
 - [Explosion effects](Explosion-Effects.md)
 - [Language selection](Languages.md)
-- [Controls](Controls.md)
+- [Controls](https://github.com/BlockException/bexceptmod/wiki/Controls)
 - [Installation and compatibility](Installation.md)
