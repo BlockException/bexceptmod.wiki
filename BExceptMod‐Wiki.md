@@ -1,0 +1,13 @@
+BExceptMod is a client-side Fabric mod for Minecraft 1.21.11, 26.1, 26.2, and
+26.3. This wiki documents each feature separately.
+
+## Feature guides
+
+- [System HUD](System-HUD.md)
+- [Frame-time display](Frame-Time.md)
+- [Night vision](Night-Vision.md)
+- [Performance mode](Performance-Mode.md)
+- [Explosion effects](Explosion-Effects.md)
+- [Language selection](Languages.md)
+- [Controls](Controls.md)
+- [Installation and compatibility](Installation.md)
