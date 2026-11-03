@@ -5,7 +5,7 @@ BExceptMod is a client-side Fabric mod for Minecraft 1.21.11, 26.1, 26.2, and
 
 - [System HUD](https://github.com/BlockException/bexceptmod/wiki/System%E2%80%90HUD)
 - [Frame-time display](Frame-Time.md)
-- [Night vision](Night-Vision.md)
+- [Night vision](https://github.com/BlockException/bexceptmod/wiki/Night-Vision)
 - [Performance mode](Performance-Mode.md)
 - [Explosion effects](Explosion-Effects.md)
 - [Language selection](Languages.md)
